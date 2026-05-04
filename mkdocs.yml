@@ -1,0 +1,44 @@
+site_name: OpenClaw 技术指南
+site_description: 阿里云部署 OpenClaw + 元宝关联 + 百度网盘控制
+site_author: AI Assistant
+
+repo_url: https://github.com/your-repo
+repo_name: your-repo
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.snippets
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+
+nav:
+  - 首页: index.md
+  - 部署指南: deployment.md
+  - 常见问题: faq.md
+  - 命令速查: commands.md
